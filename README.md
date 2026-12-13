@@ -2,7 +2,20 @@
 
 [Сайт проекта](https://webpraxis.ru) · [Последний стабильный релиз](https://github.com/kobprog/webpraxis-releases/releases/latest).
 
-## Стабильный выпуск v0.1.16
+[Начало нового чата](https://github.com/kobprog/webpraxis/blob/main/docs/SESSION_HANDOFF.md) · [Правила канала](AGENTS.md)
+
+## Стабильный выпуск v0.1.17
+
+[Выпуск v0.1.17](https://github.com/kobprog/webpraxis-releases/releases/tag/v0.1.17) опубликован 12 декабря 2026 года по Москве. На 14 декабря тег и оба вложения подтверждены через GitHub. В [журнале выпуска](https://github.com/kobprog/webpraxis/blob/5ca3e01362525dadba4500fd683c05722f4a91c4/docs/STATUS.md#предыдущая-приёмка-и-выпуск) зафиксированы проверка подписи, ревизия `835023ca8cfe1777afa83f8df588cce6c95ad16b` и образ `sha256:717ba0c79d041a5de5b9525b6b7379c1eddcdb99aee84b94abe450a9c4319d83`.
+
+| Вложение | Байт | SHA-256 по данным GitHub |
+| --- | ---: | --- |
+| cabinet.json | 732 | `c24d6c872f71e4838263ae41352cbc93536bbdcc6243e52c20ab1baac0f0db77` |
+| cabinet.json.sig | 314 | `456d9dd4fa7182049639f6d20696774fcf9c3eab27d2bf519a69b1d1ef494d5c` |
+
+Переход с v0.1.16 предусмотрен. Предложение обновления и установку проверяют в каждом кабинете отдельно. Номер v0.1.17 не обозначает схему БД 17. Первый [выпуск новой схемы](https://github.com/kobprog/webpraxis/blob/main/docs/MANAGED_UPDATES.md) предназначен для чистой установки.
+
+## Предыдущий стабильный выпуск v0.1.16
 
 11 декабря 2026 года GitHub вернул [v0.1.16](https://github.com/kobprog/webpraxis-releases/releases/tag/v0.1.16) как latest. Ревизия приложения `46220bd839c5e22c80bdb0955f3a2018b07ca8b5`, digest образа `sha256:271e6db6b0f4571be7da84daffcec6f5651543f731e4f950a5a6257d0f932538`. Оба вложения скачаны, подпись манифеста проверена ключом издателя.
 
