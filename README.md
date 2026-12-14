@@ -4,7 +4,24 @@
 
 [Начало нового чата](https://github.com/kobprog/webpraxis/blob/main/docs/SESSION_HANDOFF.md) · [Правила канала](AGENTS.md)
 
-## Стабильный выпуск v0.1.17
+## Стабильный выпуск v0.1.19
+
+[v0.1.19](https://github.com/kobprog/webpraxis-releases/releases/tag/v0.1.19) опубликован 14 декабря 2026 года. GitHub подтвердил Latest, `draft=false` и `prerelease=false`. Ревизия приложения `fc253bc431f16eb7a2842904b9fc12199e8be4ae`. Образ `ghcr.io/kobprog/webpraxis@sha256:426709c5c97a0648099ade7351a26257bce5e1c0f14d6479e5c8bb1f82493710`.
+
+| Вложение | Байт | SHA-256 скачанного файла |
+| --- | ---: | --- |
+| `cabinet.json` | 915 | `7a1e3a5e92d51681216e463bf300215faeb494949c5aac1ff039b666921912bb` |
+| `cabinet.json.sig` | 314 | `143099c7db438da392b8cda4bff83547bd59994cea8b4346678565624b40b9f6` |
+
+Манифест совпал с кандидатом kobelev. OpenSSH подтвердил подпись Ed25519 в пространстве `cabinet-release-v1`. Выпуск поддерживает чистую установку. Для обновления `from` пуст, `transition_from` допускает только v0.1.18 с ревизией `1c52de2433f3a6878398b986b81d27ac5c52c282` и контрактом `ed9ba3a98fbfd11a47160d3d48891334540835f52464e589b27a35226d008c79`. Новый контракт `1c6d4c5f37339a2b76db00d349e39b6d2b58dfdd89d7660609a9474d45e6ee4c`. Фактическое обновление проверяется отдельно на каждом сервере.
+
+Для первой установки поставщик передаёт готовый `customer-cabinet.sh` и его SHA-256 по [инструкции кабинета](https://github.com/kobprog/webpraxis/blob/main/installer/README.md#один-установщик-для-всех-кабинетов). В закрытом проекте доступ к файлу есть у поставщика. Заказчик получает файл отдельно. `start-stage.sh` предназначен только для тестовых доменов разработчика. Два архива исходников GitHub не содержат установщик заказчика.
+
+## Предыдущий выпуск v0.1.18
+
+[Версия v0.1.18](https://github.com/kobprog/webpraxis-releases/releases/tag/v0.1.18) открыла схему 17 для чистых установок. Переход с v0.1.17 не предусмотрен.
+
+## Предыдущий выпуск v0.1.17
 
 [Выпуск v0.1.17](https://github.com/kobprog/webpraxis-releases/releases/tag/v0.1.17) опубликован 12 декабря 2026 года по Москве. На 14 декабря тег и оба вложения подтверждены через GitHub. В [журнале выпуска](https://github.com/kobprog/webpraxis/blob/5ca3e01362525dadba4500fd683c05722f4a91c4/docs/STATUS.md#предыдущая-приёмка-и-выпуск) зафиксированы проверка подписи, ревизия `835023ca8cfe1777afa83f8df588cce6c95ad16b` и образ `sha256:717ba0c79d041a5de5b9525b6b7379c1eddcdb99aee84b94abe450a9c4319d83`.
 
